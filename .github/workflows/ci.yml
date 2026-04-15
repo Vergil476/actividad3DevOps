@@ -24,8 +24,8 @@ jobs:
       - name: Ejecutar aplicación (test básico)
         run: |
           python app/app.py &
-          sleep 5
+          sleep 10
 
       - name: Verificar que responde
         run: |
-          curl http://localhost:80
+          curl http://localhost:5000
